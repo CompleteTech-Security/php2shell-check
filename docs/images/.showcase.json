@@ -1,0 +1,18 @@
+{
+ "outputs": {
+  "card.svg": {
+   "bytes": 25310,
+   "fingerprint": "2b35d601f6f582b574562945136517615dd4fb04e9758ad28d3d326d64bf190b",
+   "repository_id": 1429043442,
+   "sha256": "93cd0d28cd4317387606935dc5ce473ad83b2d543e9a5127c9946541c79278ec",
+   "staged_description": {
+    "live_description_sha256": "5cc18ba47ecc72074723e12f62eca76bb95276eb22a95ebb351125b1db057b86",
+    "sha256": "d76fb55dab79295be06c82752670d4d58bfda3d6e4fec6965653657fa61e349e",
+    "text": "Check reported PHP runtime evidence for CVE-2026-109618 and CVE-2026-109619 with the CompleteTech LLC checker."
+   }
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
