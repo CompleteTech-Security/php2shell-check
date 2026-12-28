@@ -1,0 +1,7 @@
+for: CompleteTech-Security/php2shell-check
+subtitle: Reads the PHP version a site already advertises
+chips:
+  key:
+  - No exploit payloads
+  attrs:
+  - Python
